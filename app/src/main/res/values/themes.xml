@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.AppTenisClub" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="editTextColor">#000000</item>
+
+        <item name="colorOnSurfaceVariant">#444444</item>
+
+        <item name="colorOnSurface">#000000</item>
+
+        <item name="colorPrimary">#2E7D32</item>
+
+    </style>
+
+    <style name="Theme.AppTenisClub" parent="Base.Theme.AppTenisClub" />
+
+    <style name="RoundedSquare">
+        <item name="cornerSize">25dp</item>
+        <item name="cornerFamily">rounded</item>
+    </style>
+</resources>

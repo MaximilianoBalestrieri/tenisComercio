@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/titulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mis Próximos Turnos"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Lista de Reservas del usuario -->
+    <ListView
+        android:id="@+id/listViewMisReservas"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/titulo"
+        android:layout_above="@id/layoutBotones"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Contenedor de botones fijo abajo -->
+    <LinearLayout
+        android:id="@+id/layoutBotones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true">
+
+        <Button
+            android:id="@+id/btnPerfil"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="MI PERFIL"
+            android:layout_marginEnd="5dp"
+            android:backgroundTint="#607D8B"/>
+
+        <Button
+            android:id="@+id/btnIrAReservar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="NUEVA RESERVA"
+            android:layout_marginStart="5dp"
+            android:backgroundTint="#4CAF50"/>
+    </LinearLayout>
+</RelativeLayout>
